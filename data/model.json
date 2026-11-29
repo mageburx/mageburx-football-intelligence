@@ -1,7 +1,7 @@
 {
   "schema": 4,
   "method": "Poisson independente; Dixon-Coles (rho fixo); Elo; mistura 80/20",
-  "generated_at": "2026-11-29T13:18:49+00:00",
+  "generated_at": "2026-11-29T21:45:20+00:00",
   "note": "Avaliação walk-forward na época atual; seleção exploratória, não teste independente. Sem xG, lesões ou notícias quantificados.",
   "leagues": {
     "nl": {
@@ -9888,57 +9888,23 @@
       "played": 103,
       "evaluations": {
         "poisson": {
-          "n": 71,
-          "brier": 0.5908,
-          "log_loss": 0.9861
+          "n": 72,
+          "brier": 0.5877,
+          "log_loss": 0.9819
         },
         "dc": {
-          "n": 71,
-          "brier": 0.5934,
-          "log_loss": 0.9911
+          "n": 72,
+          "brier": 0.5905,
+          "log_loss": 0.987
         },
         "blend": {
-          "n": 71,
-          "brier": 0.5931,
-          "log_loss": 0.9905
+          "n": 72,
+          "brier": 0.5898,
+          "log_loss": 0.986
         }
       },
       "selected": "poisson",
       "predictions": {
-        "2514040": {
-          "p1": 0.50679,
-          "px": 0.29446,
-          "p2": 0.19875,
-          "over": 0.30909,
-          "btts": 0.36131,
-          "markets": {
-            "over_0_5": 0.84999,
-            "under_0_5": 0.15001,
-            "over_1_5": 0.58693,
-            "under_1_5": 0.41307,
-            "over_2_5": 0.30909,
-            "under_2_5": 0.69091,
-            "over_3_5": 0.13351,
-            "under_3_5": 0.86649,
-            "home_over_0_5": 0.71908,
-            "home_over_1_5": 0.36239,
-            "home_over_2_5": 0.13596,
-            "away_over_0_5": 0.49222,
-            "away_over_1_5": 0.1481,
-            "away_over_2_5": 0.03149,
-            "btts_yes": 0.36131,
-            "btts_no": 0.63869,
-            "double_1x": 0.80125,
-            "double_x2": 0.49321,
-            "double_12": 0.70554
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.27,
-          "lambdaA": 0.678,
-          "leagueMatches": 103,
-          "model": "poisson",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
         "2514034": {
           "p1": 0.43414,
           "px": 0.2504,
@@ -15490,159 +15456,23 @@
       "played": 91,
       "evaluations": {
         "poisson": {
-          "n": 58,
-          "brier": 0.6523,
-          "log_loss": 1.0784
+          "n": 62,
+          "brier": 0.6583,
+          "log_loss": 1.0863
         },
         "dc": {
-          "n": 58,
-          "brier": 0.6511,
-          "log_loss": 1.0764
+          "n": 62,
+          "brier": 0.657,
+          "log_loss": 1.0846
         },
         "blend": {
-          "n": 58,
-          "brier": 0.6464,
-          "log_loss": 1.0688
+          "n": 62,
+          "brier": 0.6513,
+          "log_loss": 1.0755
         }
       },
       "selected": "blend",
       "predictions": {
-        "2481884": {
-          "p1": 0.27231,
-          "px": 0.23067,
-          "p2": 0.49702,
-          "over": 0.67235,
-          "btts": 0.6601,
-          "markets": {
-            "over_0_5": 0.96328,
-            "under_0_5": 0.03672,
-            "over_1_5": 0.8656,
-            "under_1_5": 0.1344,
-            "over_2_5": 0.67235,
-            "under_2_5": 0.32765,
-            "over_3_5": 0.45548,
-            "under_3_5": 0.54452,
-            "home_over_0_5": 0.74735,
-            "home_over_1_5": 0.39976,
-            "home_over_2_5": 0.16067,
-            "away_over_0_5": 0.87604,
-            "away_over_1_5": 0.61723,
-            "away_over_2_5": 0.34707,
-            "btts_yes": 0.6601,
-            "btts_no": 0.3399,
-            "double_1x": 0.50298,
-            "double_x2": 0.72769,
-            "double_12": 0.76933
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.376,
-          "lambdaA": 2.088,
-          "leagueMatches": 91,
-          "model": "blend",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
-        "2481886": {
-          "p1": 0.30232,
-          "px": 0.25916,
-          "p2": 0.43852,
-          "over": 0.55097,
-          "btts": 0.58307,
-          "markets": {
-            "over_0_5": 0.93738,
-            "under_0_5": 0.06262,
-            "over_1_5": 0.79015,
-            "under_1_5": 0.20985,
-            "over_2_5": 0.55097,
-            "under_2_5": 0.44903,
-            "over_3_5": 0.32742,
-            "under_3_5": 0.67258,
-            "home_over_0_5": 0.71856,
-            "home_over_1_5": 0.36174,
-            "home_over_2_5": 0.13555,
-            "away_over_0_5": 0.80189,
-            "away_over_1_5": 0.48116,
-            "away_over_2_5": 0.22154,
-            "btts_yes": 0.58307,
-            "btts_no": 0.41693,
-            "double_1x": 0.56148,
-            "double_x2": 0.69768,
-            "double_12": 0.74084
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.268,
-          "lambdaA": 1.619,
-          "leagueMatches": 91,
-          "model": "blend",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
-        "2481883": {
-          "p1": 0.38282,
-          "px": 0.27859,
-          "p2": 0.33859,
-          "over": 0.46728,
-          "btts": 0.52499,
-          "markets": {
-            "over_0_5": 0.91379,
-            "under_0_5": 0.08621,
-            "over_1_5": 0.72912,
-            "under_1_5": 0.27088,
-            "over_2_5": 0.46728,
-            "under_2_5": 0.53272,
-            "over_3_5": 0.25175,
-            "under_3_5": 0.74825,
-            "home_over_0_5": 0.73149,
-            "home_over_1_5": 0.37844,
-            "home_over_2_5": 0.14633,
-            "away_over_0_5": 0.70728,
-            "away_over_1_5": 0.34767,
-            "away_over_2_5": 0.12676,
-            "btts_yes": 0.52499,
-            "btts_no": 0.47501,
-            "double_1x": 0.66141,
-            "double_x2": 0.61718,
-            "double_12": 0.72141
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.315,
-          "lambdaA": 1.229,
-          "leagueMatches": 91,
-          "model": "blend",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
-        "2481887": {
-          "p1": 0.45948,
-          "px": 0.26528,
-          "p2": 0.27524,
-          "over": 0.49887,
-          "btts": 0.53616,
-          "markets": {
-            "over_0_5": 0.92352,
-            "under_0_5": 0.07648,
-            "over_1_5": 0.75294,
-            "under_1_5": 0.24706,
-            "over_2_5": 0.49887,
-            "under_2_5": 0.50113,
-            "over_3_5": 0.27919,
-            "under_3_5": 0.72081,
-            "home_over_0_5": 0.79064,
-            "home_over_1_5": 0.46326,
-            "home_over_2_5": 0.2073,
-            "away_over_0_5": 0.66905,
-            "away_over_1_5": 0.30309,
-            "away_over_2_5": 0.10075,
-            "btts_yes": 0.53616,
-            "btts_no": 0.46384,
-            "double_1x": 0.72476,
-            "double_x2": 0.54052,
-            "double_12": 0.73472
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.564,
-          "lambdaA": 1.106,
-          "leagueMatches": 91,
-          "model": "blend",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
         "2481885": {
           "p1": 0.32416,
           "px": 0.22869,
