@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T11:59:04+00:00",
+  "generated_at": "2026-12-06T20:26:03+00:00",
   "source": {
     "name": "Cornerflick",
     "url": "https://cornerflick.com",
@@ -12,8 +12,8 @@
   "leagues": {
     "pt": {
       "status": "sample_available",
-      "match_count": 111,
-      "coverage_dates": "2026-08-07/2026-12-05",
+      "match_count": 114,
+      "coverage_dates": "2026-08-07/2026-12-06",
       "sample_checked": 2,
       "valid_match_samples": 1,
       "stats_fields_validated": {
@@ -30,8 +30,8 @@
     },
     "dk": {
       "status": "sample_available",
-      "match_count": 85,
-      "coverage_dates": "2026-08-07/2026-12-05",
+      "match_count": 89,
+      "coverage_dates": "2026-08-07/2026-12-06",
       "sample_checked": 2,
       "valid_match_samples": 1,
       "stats_fields_validated": {
