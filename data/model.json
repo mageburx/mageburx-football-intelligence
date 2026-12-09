@@ -1,7 +1,7 @@
 {
   "schema": 4,
   "method": "Poisson independente; Dixon-Coles (rho fixo); Elo; mistura 80/20",
-  "generated_at": "2026-12-09T00:46:30+00:00",
+  "generated_at": "2026-12-09T12:44:50+00:00",
   "note": "Avaliação walk-forward na época atual; seleção exploratória, não teste independente. Sem xG, lesões ou notícias quantificados.",
   "leagues": {
     "nl": {
@@ -7869,295 +7869,295 @@
       "data_partial": true
     },
     "no": {
-      "played": 224,
+      "played": 232,
       "evaluations": {
         "poisson": {
-          "n": 193,
-          "brier": 0.6002,
-          "log_loss": 1.0083
+          "n": 201,
+          "brier": 0.6001,
+          "log_loss": 1.0082
         },
         "dc": {
-          "n": 193,
-          "brier": 0.6013,
-          "log_loss": 1.0111
+          "n": 201,
+          "brier": 0.6011,
+          "log_loss": 1.0108
         },
         "blend": {
-          "n": 193,
-          "brier": 0.5968,
-          "log_loss": 1.0024
+          "n": 201,
+          "brier": 0.5966,
+          "log_loss": 1.0022
         }
       },
       "selected": "poisson",
       "predictions": {
         "fantasy-no:2026:233": {
-          "p1": 0.80471,
-          "px": 0.10964,
-          "p2": 0.08565,
-          "over": 0.85202,
-          "btts": 0.68095,
+          "p1": 0.80089,
+          "px": 0.11165,
+          "p2": 0.08746,
+          "over": 0.84749,
+          "btts": 0.67887,
           "markets": {
-            "over_0_5": 0.98907,
-            "under_0_5": 0.01093,
-            "over_1_5": 0.95221,
-            "under_1_5": 0.04779,
-            "over_2_5": 0.85202,
-            "under_2_5": 0.14798,
-            "over_3_5": 0.69711,
-            "under_3_5": 0.30289,
-            "home_over_0_5": 0.97108,
-            "home_over_1_5": 0.8686,
-            "home_over_2_5": 0.68705,
-            "away_over_0_5": 0.69894,
-            "away_over_1_5": 0.33754,
-            "away_over_2_5": 0.12061,
-            "btts_yes": 0.68095,
-            "btts_no": 0.31905,
-            "double_1x": 0.91435,
-            "double_x2": 0.19529,
-            "double_12": 0.89036
+            "over_0_5": 0.9886,
+            "under_0_5": 0.0114,
+            "over_1_5": 0.95036,
+            "under_1_5": 0.04964,
+            "over_2_5": 0.84749,
+            "under_2_5": 0.15251,
+            "over_3_5": 0.68999,
+            "under_3_5": 0.31001,
+            "home_over_0_5": 0.96986,
+            "home_over_1_5": 0.86432,
+            "home_over_2_5": 0.67951,
+            "away_over_0_5": 0.6976,
+            "away_over_1_5": 0.33593,
+            "away_over_2_5": 0.11965,
+            "btts_yes": 0.67887,
+            "btts_no": 0.32113,
+            "double_1x": 0.91254,
+            "double_x2": 0.19911,
+            "double_12": 0.88835
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 3.543,
-          "lambdaA": 1.2,
-          "leagueMatches": 224,
+          "lambdaH": 3.502,
+          "lambdaA": 1.196,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:234": {
-          "p1": 0.34519,
-          "px": 0.20605,
-          "p2": 0.44875,
-          "over": 0.75843,
-          "btts": 0.74684,
+          "p1": 0.3464,
+          "px": 0.20701,
+          "p2": 0.44659,
+          "over": 0.75394,
+          "btts": 0.74347,
           "markets": {
-            "over_0_5": 0.97682,
-            "under_0_5": 0.02318,
-            "over_1_5": 0.91111,
-            "under_1_5": 0.08889,
-            "over_2_5": 0.75843,
-            "under_2_5": 0.24157,
-            "over_3_5": 0.56192,
-            "under_3_5": 0.43808,
-            "home_over_0_5": 0.8434,
-            "home_over_1_5": 0.55305,
-            "home_over_2_5": 0.28389,
-            "away_over_0_5": 0.88026,
-            "away_over_1_5": 0.62611,
-            "away_over_2_5": 0.35642,
-            "btts_yes": 0.74684,
-            "btts_no": 0.25316,
-            "double_1x": 0.55125,
-            "double_x2": 0.65481,
-            "double_12": 0.79395
+            "over_0_5": 0.97618,
+            "under_0_5": 0.02382,
+            "over_1_5": 0.90891,
+            "under_1_5": 0.09109,
+            "over_2_5": 0.75394,
+            "under_2_5": 0.24606,
+            "over_3_5": 0.55599,
+            "under_3_5": 0.44401,
+            "home_over_0_5": 0.8418,
+            "home_over_1_5": 0.55009,
+            "home_over_2_5": 0.28115,
+            "away_over_0_5": 0.87785,
+            "away_over_1_5": 0.62104,
+            "away_over_2_5": 0.35105,
+            "btts_yes": 0.74347,
+            "btts_no": 0.25653,
+            "double_1x": 0.55341,
+            "double_x2": 0.6536,
+            "double_12": 0.79299
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.854,
-          "lambdaA": 2.122,
-          "leagueMatches": 224,
+          "lambdaH": 1.844,
+          "lambdaA": 2.103,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:235": {
-          "p1": 0.51488,
-          "px": 0.20507,
-          "p2": 0.28006,
-          "over": 0.72725,
-          "btts": 0.71126,
+          "p1": 0.5137,
+          "px": 0.206,
+          "p2": 0.2803,
+          "over": 0.72278,
+          "btts": 0.70789,
           "markets": {
-            "over_0_5": 0.97232,
-            "under_0_5": 0.02768,
-            "over_1_5": 0.89536,
-            "under_1_5": 0.10464,
-            "over_2_5": 0.72725,
-            "under_2_5": 0.27275,
-            "over_3_5": 0.52165,
-            "under_3_5": 0.47835,
-            "home_over_0_5": 0.88787,
-            "home_over_1_5": 0.64252,
-            "home_over_2_5": 0.37409,
-            "away_over_0_5": 0.79571,
-            "away_over_1_5": 0.47125,
-            "away_over_2_5": 0.2136,
-            "btts_yes": 0.71126,
-            "btts_no": 0.28874,
-            "double_1x": 0.71994,
-            "double_x2": 0.48512,
-            "double_12": 0.79493
+            "over_0_5": 0.97162,
+            "under_0_5": 0.02838,
+            "over_1_5": 0.89305,
+            "under_1_5": 0.10695,
+            "over_2_5": 0.72278,
+            "under_2_5": 0.27722,
+            "over_3_5": 0.51605,
+            "under_3_5": 0.48395,
+            "home_over_0_5": 0.88601,
+            "home_over_1_5": 0.63847,
+            "home_over_2_5": 0.36968,
+            "away_over_0_5": 0.7935,
+            "away_over_1_5": 0.46775,
+            "away_over_2_5": 0.21083,
+            "btts_yes": 0.70789,
+            "btts_no": 0.29211,
+            "double_1x": 0.7197,
+            "double_x2": 0.4863,
+            "double_12": 0.794
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 2.188,
-          "lambdaA": 1.588,
-          "leagueMatches": 224,
+          "lambdaH": 2.172,
+          "lambdaA": 1.577,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:236": {
-          "p1": 0.51116,
-          "px": 0.23211,
-          "p2": 0.25673,
-          "over": 0.5758,
-          "btts": 0.58989,
+          "p1": 0.51015,
+          "px": 0.23277,
+          "p2": 0.25708,
+          "over": 0.5731,
+          "btts": 0.588,
           "markets": {
-            "over_0_5": 0.94351,
-            "under_0_5": 0.05649,
-            "over_1_5": 0.80665,
-            "under_1_5": 0.19335,
-            "over_2_5": 0.5758,
-            "under_2_5": 0.4242,
-            "over_3_5": 0.35175,
-            "under_3_5": 0.64825,
-            "home_over_0_5": 0.83315,
-            "home_over_1_5": 0.53438,
-            "home_over_2_5": 0.26688,
-            "away_over_0_5": 0.70025,
-            "away_over_1_5": 0.33911,
-            "away_over_2_5": 0.12156,
-            "btts_yes": 0.58989,
-            "btts_no": 0.41011,
-            "double_1x": 0.74327,
-            "double_x2": 0.48884,
-            "double_12": 0.76789
+            "over_0_5": 0.94288,
+            "under_0_5": 0.05712,
+            "over_1_5": 0.80487,
+            "under_1_5": 0.19513,
+            "over_2_5": 0.5731,
+            "under_2_5": 0.4269,
+            "over_3_5": 0.34907,
+            "under_3_5": 0.65093,
+            "home_over_0_5": 0.83179,
+            "home_over_1_5": 0.53195,
+            "home_over_2_5": 0.26471,
+            "away_over_0_5": 0.69909,
+            "away_over_1_5": 0.33771,
+            "away_over_2_5": 0.12072,
+            "btts_yes": 0.588,
+            "btts_no": 0.412,
+            "double_1x": 0.74292,
+            "double_x2": 0.48985,
+            "double_12": 0.76723
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.791,
-          "lambdaA": 1.205,
-          "leagueMatches": 224,
+          "lambdaH": 1.783,
+          "lambdaA": 1.201,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:237": {
-          "p1": 0.70891,
-          "px": 0.16631,
-          "p2": 0.12478,
-          "over": 0.67153,
-          "btts": 0.57105,
+          "p1": 0.70558,
+          "px": 0.16796,
+          "p2": 0.12646,
+          "over": 0.66767,
+          "btts": 0.56999,
           "markets": {
-            "over_0_5": 0.96401,
-            "under_0_5": 0.03599,
-            "over_1_5": 0.86426,
-            "under_1_5": 0.13574,
-            "over_2_5": 0.67153,
-            "under_2_5": 0.32847,
-            "over_3_5": 0.45452,
-            "under_3_5": 0.54548,
-            "home_over_0_5": 0.91781,
-            "home_over_1_5": 0.71244,
-            "home_over_2_5": 0.45586,
-            "away_over_0_5": 0.61726,
-            "away_over_1_5": 0.24967,
-            "away_over_2_5": 0.07316,
-            "btts_yes": 0.57105,
-            "btts_no": 0.42895,
-            "double_1x": 0.87522,
-            "double_x2": 0.29109,
-            "double_12": 0.83369
+            "over_0_5": 0.96331,
+            "under_0_5": 0.03669,
+            "over_1_5": 0.86207,
+            "under_1_5": 0.13793,
+            "over_2_5": 0.66767,
+            "under_2_5": 0.33233,
+            "over_3_5": 0.45008,
+            "under_3_5": 0.54992,
+            "home_over_0_5": 0.91613,
+            "home_over_1_5": 0.70827,
+            "home_over_2_5": 0.45067,
+            "away_over_0_5": 0.61717,
+            "away_over_1_5": 0.24959,
+            "away_over_2_5": 0.07312,
+            "btts_yes": 0.56999,
+            "btts_no": 0.43001,
+            "double_1x": 0.87354,
+            "double_x2": 0.29442,
+            "double_12": 0.83204
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 2.499,
+          "lambdaH": 2.479,
           "lambdaA": 0.96,
-          "leagueMatches": 224,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:238": {
-          "p1": 0.50032,
-          "px": 0.21892,
-          "p2": 0.28076,
-          "over": 0.6586,
-          "btts": 0.65928,
+          "p1": 0.49948,
+          "px": 0.21969,
+          "p2": 0.28083,
+          "over": 0.65487,
+          "btts": 0.65649,
           "markets": {
-            "over_0_5": 0.96068,
-            "under_0_5": 0.03932,
-            "over_1_5": 0.85785,
-            "under_1_5": 0.14215,
-            "over_2_5": 0.6586,
-            "under_2_5": 0.3414,
-            "over_3_5": 0.43977,
-            "under_3_5": 0.56023,
-            "home_over_0_5": 0.85945,
-            "home_over_1_5": 0.58367,
-            "home_over_2_5": 0.3131,
-            "away_over_0_5": 0.7605,
-            "away_over_1_5": 0.41821,
-            "away_over_2_5": 0.1736,
-            "btts_yes": 0.65928,
-            "btts_no": 0.34072,
-            "double_1x": 0.71924,
-            "double_x2": 0.49968,
-            "double_12": 0.78108
+            "over_0_5": 0.95998,
+            "under_0_5": 0.04002,
+            "over_1_5": 0.85568,
+            "under_1_5": 0.14432,
+            "over_2_5": 0.65487,
+            "under_2_5": 0.34513,
+            "over_3_5": 0.43556,
+            "under_3_5": 0.56444,
+            "home_over_0_5": 0.85784,
+            "home_over_1_5": 0.58052,
+            "home_over_2_5": 0.31001,
+            "away_over_0_5": 0.75863,
+            "away_over_1_5": 0.41554,
+            "away_over_2_5": 0.1717,
+            "btts_yes": 0.65649,
+            "btts_no": 0.34351,
+            "double_1x": 0.71917,
+            "double_x2": 0.50052,
+            "double_12": 0.78031
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.962,
-          "lambdaA": 1.429,
-          "leagueMatches": 224,
+          "lambdaH": 1.951,
+          "lambdaA": 1.421,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:239": {
-          "p1": 0.7546,
-          "px": 0.13922,
-          "p2": 0.10617,
-          "over": 0.75953,
-          "btts": 0.62059,
+          "p1": 0.75082,
+          "px": 0.14117,
+          "p2": 0.10802,
+          "over": 0.75488,
+          "btts": 0.61903,
           "markets": {
-            "over_0_5": 0.97794,
-            "under_0_5": 0.02206,
-            "over_1_5": 0.91069,
-            "under_1_5": 0.08931,
-            "over_2_5": 0.75953,
-            "under_2_5": 0.24047,
-            "over_3_5": 0.56338,
-            "under_3_5": 0.43662,
-            "home_over_0_5": 0.94651,
-            "home_over_1_5": 0.78989,
-            "home_over_2_5": 0.56056,
-            "away_over_0_5": 0.65201,
-            "away_over_1_5": 0.28468,
-            "away_over_2_5": 0.0908,
-            "btts_yes": 0.62059,
-            "btts_no": 0.37941,
-            "double_1x": 0.89383,
-            "double_x2": 0.2454,
-            "double_12": 0.86078
+            "over_0_5": 0.97728,
+            "under_0_5": 0.02272,
+            "over_1_5": 0.90841,
+            "under_1_5": 0.09159,
+            "over_2_5": 0.75488,
+            "under_2_5": 0.24512,
+            "over_3_5": 0.55722,
+            "under_3_5": 0.44278,
+            "home_over_0_5": 0.94491,
+            "home_over_1_5": 0.78523,
+            "home_over_2_5": 0.55377,
+            "away_over_0_5": 0.65139,
+            "away_over_1_5": 0.28402,
+            "away_over_2_5": 0.09046,
+            "btts_yes": 0.61903,
+            "btts_no": 0.38097,
+            "double_1x": 0.89198,
+            "double_x2": 0.24918,
+            "double_12": 0.85883
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 2.928,
-          "lambdaA": 1.056,
-          "leagueMatches": 224,
+          "lambdaH": 2.899,
+          "lambdaA": 1.054,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         },
         "fantasy-no:2026:240": {
-          "p1": 0.49473,
-          "px": 0.21276,
-          "p2": 0.29251,
-          "over": 0.69787,
-          "btts": 0.69187,
+          "p1": 0.49383,
+          "px": 0.2136,
+          "p2": 0.29257,
+          "over": 0.69369,
+          "btts": 0.68871,
           "markets": {
-            "over_0_5": 0.96757,
-            "under_0_5": 0.03243,
-            "over_1_5": 0.87985,
-            "under_1_5": 0.12015,
-            "over_2_5": 0.69787,
-            "under_2_5": 0.30213,
-            "over_3_5": 0.48553,
-            "under_3_5": 0.51447,
-            "home_over_0_5": 0.87174,
-            "home_over_1_5": 0.60834,
-            "home_over_2_5": 0.33786,
-            "away_over_0_5": 0.7877,
-            "away_over_1_5": 0.45869,
-            "away_over_2_5": 0.20375,
-            "btts_yes": 0.69187,
-            "btts_no": 0.30813,
-            "double_1x": 0.70749,
-            "double_x2": 0.50527,
-            "double_12": 0.78724
+            "over_0_5": 0.96687,
+            "under_0_5": 0.03313,
+            "over_1_5": 0.87758,
+            "under_1_5": 0.12242,
+            "over_2_5": 0.69369,
+            "under_2_5": 0.30631,
+            "over_3_5": 0.48052,
+            "under_3_5": 0.51948,
+            "home_over_0_5": 0.86997,
+            "home_over_1_5": 0.60471,
+            "home_over_2_5": 0.33415,
+            "away_over_0_5": 0.78561,
+            "away_over_1_5": 0.45546,
+            "away_over_2_5": 0.20125,
+            "btts_yes": 0.68871,
+            "btts_no": 0.31129,
+            "double_1x": 0.70743,
+            "double_x2": 0.50617,
+            "double_12": 0.7864
           },
           "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 2.054,
-          "lambdaA": 1.55,
-          "leagueMatches": 224,
+          "lambdaH": 2.04,
+          "lambdaA": 1.54,
+          "leagueMatches": 232,
           "model": "poisson",
           "note": "Modelo experimental: sem validação independente fora da amostra."
         }
@@ -8168,49 +8168,49 @@
         "double_chance_note": "Os backtests de dupla oportunidade usam Dixon-Coles fixo, não o modelo 1X2 selecionado no presente.",
         "metrics": {
           "double_1x": {
-            "n": 193,
-            "brier": 0.2077,
-            "log_loss": 0.6072,
-            "baseline_brier": 0.2089,
-            "brier_skill": 0.0059,
-            "calibration_error": 0.0408,
-            "event_frequency": 0.7098,
+            "n": 201,
+            "brier": 0.2066,
+            "log_loss": 0.6048,
+            "baseline_brier": 0.2082,
+            "brier_skill": 0.0075,
+            "calibration_error": 0.0474,
+            "event_frequency": 0.7114,
             "calibration_bins": [
               {
                 "range": "20-40%",
-                "n": 2,
-                "mean_prediction": 0.3811,
-                "observed_frequency": 1.0
+                "n": 3,
+                "mean_prediction": 0.3684,
+                "observed_frequency": 0.6667
               },
               {
                 "range": "40-60%",
-                "n": 25,
-                "mean_prediction": 0.5442,
-                "observed_frequency": 0.6
+                "n": 29,
+                "mean_prediction": 0.547,
+                "observed_frequency": 0.6552
               },
               {
                 "range": "60-80%",
-                "n": 112,
-                "mean_prediction": 0.7065,
-                "observed_frequency": 0.6875
+                "n": 114,
+                "mean_prediction": 0.7064,
+                "observed_frequency": 0.6842
               },
               {
                 "range": "80-100%",
-                "n": 54,
-                "mean_prediction": 0.854,
-                "observed_frequency": 0.7963
+                "n": 55,
+                "mean_prediction": 0.8539,
+                "observed_frequency": 0.8
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "double_x2": {
-            "n": 193,
+            "n": 201,
             "brier": 0.2331,
-            "log_loss": 0.658,
-            "baseline_brier": 0.2529,
-            "brier_skill": 0.0782,
-            "calibration_error": 0.0541,
-            "event_frequency": 0.4922,
+            "log_loss": 0.6579,
+            "baseline_brier": 0.2528,
+            "brier_skill": 0.0781,
+            "calibration_error": 0.0579,
+            "event_frequency": 0.4925,
             "calibration_bins": [
               {
                 "range": "0-20%",
@@ -8220,141 +8220,147 @@
               },
               {
                 "range": "20-40%",
-                "n": 34,
-                "mean_prediction": 0.3122,
-                "observed_frequency": 0.2059
+                "n": 35,
+                "mean_prediction": 0.3132,
+                "observed_frequency": 0.2
               },
               {
                 "range": "40-60%",
-                "n": 101,
-                "mean_prediction": 0.5048,
-                "observed_frequency": 0.5347
+                "n": 103,
+                "mean_prediction": 0.5054,
+                "observed_frequency": 0.534
               },
               {
                 "range": "60-80%",
-                "n": 56,
-                "mean_prediction": 0.6692,
-                "observed_frequency": 0.6071
+                "n": 60,
+                "mean_prediction": 0.6704,
+                "observed_frequency": 0.6
+              },
+              {
+                "range": "80-100%",
+                "n": 1,
+                "mean_prediction": 0.8272,
+                "observed_frequency": 1.0
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "double_12": {
-            "n": 193,
-            "brier": 0.1606,
-            "log_loss": 0.4995,
-            "baseline_brier": 0.1626,
-            "brier_skill": 0.0125,
-            "calibration_error": 0.0364,
-            "event_frequency": 0.7979,
+            "n": 201,
+            "brier": 0.1614,
+            "log_loss": 0.5013,
+            "baseline_brier": 0.1637,
+            "brier_skill": 0.0139,
+            "calibration_error": 0.0341,
+            "event_frequency": 0.796,
             "calibration_bins": [
               {
                 "range": "60-80%",
-                "n": 159,
-                "mean_prediction": 0.7469,
-                "observed_frequency": 0.7673
+                "n": 165,
+                "mean_prediction": 0.7472,
+                "observed_frequency": 0.7636
               },
               {
                 "range": "80-100%",
-                "n": 34,
-                "mean_prediction": 0.83,
-                "observed_frequency": 0.9412
+                "n": 36,
+                "mean_prediction": 0.8293,
+                "observed_frequency": 0.9444
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "over_0_5": {
-            "n": 193,
-            "brier": 0.0313,
-            "log_loss": 0.1457,
-            "baseline_brier": 0.0306,
-            "brier_skill": -0.0224,
-            "calibration_error": 0.0288,
-            "event_frequency": 0.9689,
+            "n": 201,
+            "brier": 0.0302,
+            "log_loss": 0.1417,
+            "baseline_brier": 0.0295,
+            "brier_skill": -0.0241,
+            "calibration_error": 0.0294,
+            "event_frequency": 0.9701,
             "calibration_bins": [
               {
                 "range": "80-100%",
-                "n": 193,
-                "mean_prediction": 0.9401,
-                "observed_frequency": 0.9689
+                "n": 201,
+                "mean_prediction": 0.9407,
+                "observed_frequency": 0.9701
               }
             ],
             "status": "nao_supera_baseline"
           },
           "under_0_5": {
-            "n": 193,
-            "brier": 0.0313,
-            "log_loss": 0.1457,
-            "baseline_brier": 0.0306,
-            "brier_skill": -0.0224,
-            "calibration_error": 0.0288,
-            "event_frequency": 0.0311,
+            "n": 201,
+            "brier": 0.0302,
+            "log_loss": 0.1417,
+            "baseline_brier": 0.0295,
+            "brier_skill": -0.0241,
+            "calibration_error": 0.0294,
+            "event_frequency": 0.0299,
             "calibration_bins": [
               {
                 "range": "0-20%",
-                "n": 193,
-                "mean_prediction": 0.0599,
-                "observed_frequency": 0.0311
+                "n": 201,
+                "mean_prediction": 0.0593,
+                "observed_frequency": 0.0299
               }
             ],
             "status": "nao_supera_baseline"
           },
           "over_1_5": {
-            "n": 193,
-            "brier": 0.1129,
-            "log_loss": 0.385,
-            "baseline_brier": 0.1062,
-            "brier_skill": -0.0624,
-            "calibration_error": 0.079,
-            "event_frequency": 0.8808,
+            "n": 201,
+            "brier": 0.1095,
+            "log_loss": 0.3767,
+            "baseline_brier": 0.1027,
+            "brier_skill": -0.0668,
+            "calibration_error": 0.0822,
+            "event_frequency": 0.8856,
             "calibration_bins": [
               {
                 "range": "60-80%",
-                "n": 95,
-                "mean_prediction": 0.7386,
-                "observed_frequency": 0.8421
+                "n": 96,
+                "mean_prediction": 0.7384,
+                "observed_frequency": 0.8438
               },
               {
                 "range": "80-100%",
-                "n": 98,
-                "mean_prediction": 0.8631,
-                "observed_frequency": 0.9184
+                "n": 105,
+                "mean_prediction": 0.8629,
+                "observed_frequency": 0.9238
               }
             ],
             "status": "nao_supera_baseline"
           },
           "under_1_5": {
-            "n": 193,
-            "brier": 0.1129,
-            "log_loss": 0.385,
-            "baseline_brier": 0.1062,
-            "brier_skill": -0.0624,
-            "calibration_error": 0.079,
-            "event_frequency": 0.1192,
+            "n": 201,
+            "brier": 0.1095,
+            "log_loss": 0.3767,
+            "baseline_brier": 0.1027,
+            "brier_skill": -0.0668,
+            "calibration_error": 0.0822,
+            "event_frequency": 0.1144,
             "calibration_bins": [
               {
                 "range": "0-20%",
-                "n": 98,
-                "mean_prediction": 0.1369,
-                "observed_frequency": 0.0816
+                "n": 105,
+                "mean_prediction": 0.1371,
+                "observed_frequency": 0.0762
               },
               {
                 "range": "20-40%",
-                "n": 95,
-                "mean_prediction": 0.2614,
-                "observed_frequency": 0.1579
+                "n": 96,
+                "mean_prediction": 0.2616,
+                "observed_frequency": 0.1562
               }
             ],
             "status": "nao_supera_baseline"
           },
           "over_2_5": {
-            "n": 193,
-            "brier": 0.2244,
-            "log_loss": 0.6401,
-            "baseline_brier": 0.2283,
-            "brier_skill": 0.0168,
-            "calibration_error": 0.0927,
-            "event_frequency": 0.6684,
+            "n": 201,
+            "brier": 0.2211,
+            "log_loss": 0.6329,
+            "baseline_brier": 0.2241,
+            "brier_skill": 0.0135,
+            "calibration_error": 0.1023,
+            "event_frequency": 0.6816,
             "calibration_bins": [
               {
                 "range": "20-40%",
@@ -8364,51 +8370,51 @@
               },
               {
                 "range": "40-60%",
-                "n": 104,
-                "mean_prediction": 0.5111,
-                "observed_frequency": 0.6635
+                "n": 107,
+                "mean_prediction": 0.5119,
+                "observed_frequency": 0.6729
               },
               {
                 "range": "60-80%",
-                "n": 75,
-                "mean_prediction": 0.6836,
-                "observed_frequency": 0.7067
+                "n": 79,
+                "mean_prediction": 0.683,
+                "observed_frequency": 0.7215
               },
               {
                 "range": "80-100%",
-                "n": 5,
-                "mean_prediction": 0.821,
-                "observed_frequency": 0.8
+                "n": 6,
+                "mean_prediction": 0.8183,
+                "observed_frequency": 0.8333
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "under_2_5": {
-            "n": 193,
-            "brier": 0.2244,
-            "log_loss": 0.6401,
-            "baseline_brier": 0.2283,
-            "brier_skill": 0.0168,
-            "calibration_error": 0.0927,
-            "event_frequency": 0.3316,
+            "n": 201,
+            "brier": 0.2211,
+            "log_loss": 0.6329,
+            "baseline_brier": 0.2241,
+            "brier_skill": 0.0135,
+            "calibration_error": 0.1023,
+            "event_frequency": 0.3184,
             "calibration_bins": [
               {
                 "range": "0-20%",
-                "n": 5,
-                "mean_prediction": 0.179,
-                "observed_frequency": 0.2
+                "n": 6,
+                "mean_prediction": 0.1817,
+                "observed_frequency": 0.1667
               },
               {
                 "range": "20-40%",
-                "n": 75,
-                "mean_prediction": 0.3164,
-                "observed_frequency": 0.2933
+                "n": 79,
+                "mean_prediction": 0.317,
+                "observed_frequency": 0.2785
               },
               {
                 "range": "40-60%",
-                "n": 104,
-                "mean_prediction": 0.4889,
-                "observed_frequency": 0.3365
+                "n": 107,
+                "mean_prediction": 0.4881,
+                "observed_frequency": 0.3271
               },
               {
                 "range": "60-80%",
@@ -8420,13 +8426,13 @@
             "status": "exploratorio_sem_validacao_externa"
           },
           "over_3_5": {
-            "n": 193,
-            "brier": 0.2429,
-            "log_loss": 0.6803,
-            "baseline_brier": 0.2446,
-            "brier_skill": 0.0069,
-            "calibration_error": 0.0865,
-            "event_frequency": 0.4093,
+            "n": 201,
+            "brier": 0.2455,
+            "log_loss": 0.6859,
+            "baseline_brier": 0.2479,
+            "brier_skill": 0.0096,
+            "calibration_error": 0.0755,
+            "event_frequency": 0.4279,
             "calibration_bins": [
               {
                 "range": "0-20%",
@@ -8436,51 +8442,51 @@
               },
               {
                 "range": "20-40%",
-                "n": 111,
-                "mean_prediction": 0.3015,
-                "observed_frequency": 0.4054
+                "n": 114,
+                "mean_prediction": 0.302,
+                "observed_frequency": 0.4123
               },
               {
                 "range": "40-60%",
-                "n": 65,
-                "mean_prediction": 0.48,
-                "observed_frequency": 0.4308
+                "n": 69,
+                "mean_prediction": 0.4786,
+                "observed_frequency": 0.4638
               },
               {
                 "range": "60-80%",
-                "n": 6,
-                "mean_prediction": 0.642,
-                "observed_frequency": 0.5
+                "n": 7,
+                "mean_prediction": 0.6396,
+                "observed_frequency": 0.5714
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "under_3_5": {
-            "n": 193,
-            "brier": 0.2429,
-            "log_loss": 0.6803,
-            "baseline_brier": 0.2446,
-            "brier_skill": 0.0069,
-            "calibration_error": 0.0865,
-            "event_frequency": 0.5907,
+            "n": 201,
+            "brier": 0.2455,
+            "log_loss": 0.6859,
+            "baseline_brier": 0.2479,
+            "brier_skill": 0.0096,
+            "calibration_error": 0.0755,
+            "event_frequency": 0.5721,
             "calibration_bins": [
               {
                 "range": "20-40%",
-                "n": 6,
-                "mean_prediction": 0.358,
-                "observed_frequency": 0.5
+                "n": 7,
+                "mean_prediction": 0.3604,
+                "observed_frequency": 0.4286
               },
               {
                 "range": "40-60%",
-                "n": 65,
-                "mean_prediction": 0.52,
-                "observed_frequency": 0.5692
+                "n": 69,
+                "mean_prediction": 0.5214,
+                "observed_frequency": 0.5362
               },
               {
                 "range": "60-80%",
-                "n": 111,
-                "mean_prediction": 0.6985,
-                "observed_frequency": 0.5946
+                "n": 114,
+                "mean_prediction": 0.698,
+                "observed_frequency": 0.5877
               },
               {
                 "range": "80-100%",
@@ -8492,13 +8498,13 @@
             "status": "exploratorio_sem_validacao_externa"
           },
           "btts_yes": {
-            "n": 193,
-            "brier": 0.2321,
-            "log_loss": 0.6571,
-            "baseline_brier": 0.2399,
-            "brier_skill": 0.0327,
-            "calibration_error": 0.0402,
-            "event_frequency": 0.6166,
+            "n": 201,
+            "brier": 0.2292,
+            "log_loss": 0.6511,
+            "baseline_brier": 0.2386,
+            "brier_skill": 0.0394,
+            "calibration_error": 0.0431,
+            "event_frequency": 0.6219,
             "calibration_bins": [
               {
                 "range": "20-40%",
@@ -8508,39 +8514,39 @@
               },
               {
                 "range": "40-60%",
-                "n": 108,
-                "mean_prediction": 0.5222,
-                "observed_frequency": 0.5556
+                "n": 110,
+                "mean_prediction": 0.5227,
+                "observed_frequency": 0.5455
               },
               {
                 "range": "60-80%",
-                "n": 82,
-                "mean_prediction": 0.6584,
-                "observed_frequency": 0.7073
+                "n": 88,
+                "mean_prediction": 0.6589,
+                "observed_frequency": 0.7273
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "btts_no": {
-            "n": 193,
-            "brier": 0.2321,
-            "log_loss": 0.6571,
-            "baseline_brier": 0.2399,
-            "brier_skill": 0.0327,
-            "calibration_error": 0.0402,
-            "event_frequency": 0.3834,
+            "n": 201,
+            "brier": 0.2292,
+            "log_loss": 0.6511,
+            "baseline_brier": 0.2386,
+            "brier_skill": 0.0394,
+            "calibration_error": 0.0431,
+            "event_frequency": 0.3781,
             "calibration_bins": [
               {
                 "range": "20-40%",
-                "n": 82,
-                "mean_prediction": 0.3416,
-                "observed_frequency": 0.2927
+                "n": 88,
+                "mean_prediction": 0.3411,
+                "observed_frequency": 0.2727
               },
               {
                 "range": "40-60%",
-                "n": 108,
-                "mean_prediction": 0.4778,
-                "observed_frequency": 0.4444
+                "n": 110,
+                "mean_prediction": 0.4773,
+                "observed_frequency": 0.4545
               },
               {
                 "range": "60-80%",
@@ -8552,13 +8558,13 @@
             "status": "exploratorio_sem_validacao_externa"
           },
           "home_over_0_5": {
-            "n": 193,
-            "brier": 0.1269,
-            "log_loss": 0.4167,
-            "baseline_brier": 0.1371,
-            "brier_skill": 0.0744,
-            "calibration_error": 0.0452,
-            "event_frequency": 0.8394,
+            "n": 201,
+            "brier": 0.1237,
+            "log_loss": 0.4094,
+            "baseline_brier": 0.1328,
+            "brier_skill": 0.0686,
+            "calibration_error": 0.0392,
+            "event_frequency": 0.8458,
             "calibration_bins": [
               {
                 "range": "40-60%",
@@ -8568,27 +8574,27 @@
               },
               {
                 "range": "60-80%",
-                "n": 79,
-                "mean_prediction": 0.747,
-                "observed_frequency": 0.7215
+                "n": 84,
+                "mean_prediction": 0.7474,
+                "observed_frequency": 0.7381
               },
               {
                 "range": "80-100%",
-                "n": 113,
+                "n": 116,
                 "mean_prediction": 0.865,
-                "observed_frequency": 0.9204
+                "observed_frequency": 0.9224
               }
             ],
             "status": "exploratorio_sem_validacao_externa"
           },
           "home_over_1_5": {
-            "n": 193,
-            "brier": 0.2333,
-            "log_loss": 0.6578,
-            "baseline_brier": 0.245,
-            "brier_skill": 0.0479,
-            "calibration_error": 0.0792,
-            "event_frequency": 0.5959,
+            "n": 201,
+            "brier": 0.2345,
+            "log_loss": 0.6604,
+            "baseline_brier": 0.2431,
+            "brier_skill": 0.0353,
+            "calibration_error": 0.0918,
+            "event_frequency": 0.607,
             "calibration_bins": [
               {
                 "range": "0-20%",
@@ -8598,21 +8604,21 @@
               },
               {
                 "range": "20-40%",
-                "n": 33,
-                "mean_prediction": 0.3556,
-                "observed_frequency": 0.3636
+                "n": 34,
+                "mean_prediction": 0.3541,
+                "observed_frequency": 0.3824
               },
               {
                 "range": "40-60%",
-                "n": 112,
-                "mean_prediction": 0.4934,
-                "observed_frequency": 0.6161
+                "n": 118,
+                "mean_prediction": 0.4926,
+                "observed_frequency": 0.6271
               },
               {
                 "range": "60-80%",
-                "n": 41,
-                "mean_prediction": 0.6833,
-                "observed_frequency": 0.7073
+                "n": 42,
+                "mean_prediction": 0.6831,
+                "observed_frequency": 0.7143
               },
               {
                 "range": "80-100%",
@@ -8624,13 +8630,13 @@
             "status": "exploratorio_sem_validacao_externa"
           },
           "away_over_0_5": {
-            "n": 193,
-            "brier": 0.194,
-            "log_loss": 0.5791,
-            "baseline_brier": 0.1912,
-            "brier_skill": -0.0148,
-            "calibration_error": 0.0988,
-            "event_frequency": 0.7461,
+            "n": 201,
+            "brier": 0.1921,
+            "log_loss": 0.5738,
+            "baseline_brier": 0.191,
+            "brier_skill": -0.0058,
+            "calibration_error": 0.0875,
+            "event_frequency": 0.7463,
             "calibration_bins": [
               {
                 "range": "40-60%",
@@ -8640,27 +8646,27 @@
               },
               {
                 "range": "60-80%",
-                "n": 136,
-                "mean_prediction": 0.7025,
-                "observed_frequency": 0.8015
+                "n": 140,
+                "mean_prediction": 0.7033,
+                "observed_frequency": 0.7929
               },
               {
                 "range": "80-100%",
-                "n": 30,
-                "mean_prediction": 0.8454,
-                "observed_frequency": 0.6667
+                "n": 34,
+                "mean_prediction": 0.8473,
+                "observed_frequency": 0.7059
               }
             ],
             "status": "nao_supera_baseline"
           },
           "away_over_1_5": {
-            "n": 193,
-            "brier": 0.2555,
-            "log_loss": 0.71,
-            "baseline_brier": 0.2493,
-            "brier_skill": -0.0252,
-            "calibration_error": 0.0772,
-            "event_frequency": 0.4352,
+            "n": 201,
+            "brier": 0.2521,
+            "log_loss": 0.7027,
+            "baseline_brier": 0.2503,
+            "brier_skill": -0.0073,
+            "calibration_error": 0.0795,
+            "event_frequency": 0.4428,
             "calibration_bins": [
               {
                 "range": "0-20%",
@@ -8670,21 +8676,21 @@
               },
               {
                 "range": "20-40%",
-                "n": 111,
-                "mean_prediction": 0.308,
-                "observed_frequency": 0.3694
+                "n": 114,
+                "mean_prediction": 0.3092,
+                "observed_frequency": 0.3596
               },
               {
                 "range": "40-60%",
-                "n": 58,
-                "mean_prediction": 0.4795,
-                "observed_frequency": 0.5345
+                "n": 62,
+                "mean_prediction": 0.4822,
+                "observed_frequency": 0.5645
               },
               {
                 "range": "60-80%",
-                "n": 6,
-                "mean_prediction": 0.6633,
-                "observed_frequency": 0.6667
+                "n": 7,
+                "mean_prediction": 0.6795,
+                "observed_frequency": 0.7143
               }
             ],
             "status": "nao_supera_baseline"
