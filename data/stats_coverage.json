@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T19:48:40+00:00",
+  "generated_at": "2026-12-19T22:59:09+00:00",
   "source": {
     "name": "Cornerflick",
     "url": "https://cornerflick.com",
@@ -12,8 +12,8 @@
   "leagues": {
     "pt": {
       "status": "sample_available",
-      "match_count": 125,
-      "coverage_dates": "2026-08-07/2026-12-14",
+      "match_count": 127,
+      "coverage_dates": "2026-08-07/2026-12-19",
       "sample_checked": 2,
       "valid_match_samples": 1,
       "stats_fields_validated": {
