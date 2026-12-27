@@ -1,7 +1,7 @@
 {
   "schema": 4,
   "method": "Poisson independente; Dixon-Coles (rho fixo); Elo; mistura 80/20",
-  "generated_at": "2026-12-27T16:07:14+00:00",
+  "generated_at": "2026-12-27T20:39:33+00:00",
   "note": "Avaliação walk-forward na época atual; seleção exploratória, não teste independente. Sem xG, lesões ou notícias quantificados.",
   "leagues": {
     "nl": {
@@ -7819,57 +7819,23 @@
       "played": 134,
       "evaluations": {
         "poisson": {
-          "n": 102,
-          "brier": 0.5914,
-          "log_loss": 0.9894
+          "n": 103,
+          "brier": 0.59,
+          "log_loss": 0.9875
         },
         "dc": {
-          "n": 102,
-          "brier": 0.5923,
-          "log_loss": 0.9912
+          "n": 103,
+          "brier": 0.591,
+          "log_loss": 0.9894
         },
         "blend": {
-          "n": 102,
-          "brier": 0.592,
-          "log_loss": 0.9916
+          "n": 103,
+          "brier": 0.5905,
+          "log_loss": 0.9895
         }
       },
       "selected": "poisson",
       "predictions": {
-        "2514074": {
-          "p1": 0.45329,
-          "px": 0.23378,
-          "p2": 0.31293,
-          "over": 0.606,
-          "btts": 0.62685,
-          "markets": {
-            "over_0_5": 0.95008,
-            "under_0_5": 0.04992,
-            "over_1_5": 0.82624,
-            "under_1_5": 0.17376,
-            "over_2_5": 0.606,
-            "under_2_5": 0.394,
-            "over_3_5": 0.3826,
-            "under_3_5": 0.6174,
-            "home_over_0_5": 0.82272,
-            "home_over_1_5": 0.51602,
-            "home_over_2_5": 0.25072,
-            "away_over_0_5": 0.75421,
-            "away_over_1_5": 0.4093,
-            "away_over_2_5": 0.1673,
-            "btts_yes": 0.62685,
-            "btts_no": 0.37315,
-            "double_1x": 0.68707,
-            "double_x2": 0.54671,
-            "double_12": 0.76622
-          },
-          "markets_source": "Dixon-Coles: golos; modelo selecionado: dupla oportunidade",
-          "lambdaH": 1.73,
-          "lambdaA": 1.403,
-          "leagueMatches": 134,
-          "model": "poisson",
-          "note": "Modelo experimental: sem validação independente fora da amostra."
-        },
         "2514071": {
           "p1": 0.27407,
           "px": 0.26084,
