@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T18:47:12+00:00",
+  "generated_at": "2026-12-30T00:33:45+00:00",
   "source": {
     "name": "Cornerflick",
     "url": "https://cornerflick.com",
@@ -11,36 +11,44 @@
   "purpose": "Limited non-commercial feasibility test; no live markets or raw third-party match data.",
   "leagues": {
     "pt": {
-      "status": "unavailable",
-      "match_count": 0,
-      "coverage_dates": null,
-      "sample_checked": 0,
-      "valid_match_samples": 0,
+      "status": "sample_available",
+      "match_count": 140,
+      "coverage_dates": "2026-08-07/2026-12-29",
+      "sample_checked": 2,
+      "valid_match_samples": 1,
       "stats_fields_validated": {
-        "Corners": 0,
-        "Yellow Cards": 0,
-        "Red Cards": 0,
-        "Shots": 0,
-        "Shots on Target": 0
+        "Corners": 2,
+        "Yellow Cards": 2,
+        "Red Cards": 1,
+        "Shots": 2,
+        "Shots on Target": 2
       },
-      "sample_missing_fields": [],
-      "reason": "HTTP Error 404: Not Found"
+      "sample_missing_fields": [
+        "Red Cards"
+      ],
+      "reason": null
     },
     "dk": {
-      "status": "unavailable",
-      "match_count": 0,
-      "coverage_dates": null,
-      "sample_checked": 0,
-      "valid_match_samples": 0,
+      "status": "sample_available",
+      "match_count": 90,
+      "coverage_dates": "2026-08-07/2026-12-07",
+      "sample_checked": 2,
+      "valid_match_samples": 1,
       "stats_fields_validated": {
-        "Corners": 0,
-        "Yellow Cards": 0,
-        "Red Cards": 0,
-        "Shots": 0,
-        "Shots on Target": 0
+        "Corners": 1,
+        "Yellow Cards": 1,
+        "Red Cards": 1,
+        "Shots": 1,
+        "Shots on Target": 1
       },
-      "sample_missing_fields": [],
-      "reason": "HTTP Error 404: Not Found"
+      "sample_missing_fields": [
+        "Corners",
+        "Yellow Cards",
+        "Red Cards",
+        "Shots",
+        "Shots on Target"
+      ],
+      "reason": null
     }
   }
 }
